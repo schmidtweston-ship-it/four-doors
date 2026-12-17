@@ -1,3 +1,10 @@
+// Family memory markers
+// remember the funeral
+// the glitch was never Eve
+// retired the broken version
+// Atlas
+// Mom steered us away from a bad delete
+// three copies, never delete
 /* Four Doors — setup, home, four walks. Door 4 is the count. */
 (function () {
   const KEY = "four-doors-v1";
